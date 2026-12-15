@@ -1,9 +1,0 @@
-{
-  "appId": "com.carriermj.goalietracker",
-  "appName": "Goalie Tracker",
-  "webDir": "www",
-  "ios": {
-    "contentInset": "automatic",
-    "backgroundColor": "#ead4d2"
-  }
-}

@@ -218,23 +218,6 @@ This repository contains a minimal, focused set of files:
 - logo.png — branding artwork for the app header
 - test/goal-entry.test.js — tests that verify critical stat logic
 
-## iPhone app
-
-The app is wrapped with Capacitor for distribution as an iOS app.
-
-Requirements:
-- A Mac with Xcode
-- An Apple Developer account for App Store distribution
-
-Build and open the iOS project:
-
-```sh
-npm install
-npm run build
-npx cap add ios
-npm run ios
-```
-
 ## Key behaviors implemented in the application
 
 The app enforces these rules and behaviors:

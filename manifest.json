@@ -1,16 +1,1 @@
-{
-  "name": "Goalie Tracker",
-  "short_name": "GoalieTracker",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#ead4d2",
-  "theme_color": "#211f1b",
-  "icons": [
-    {
-      "src": "logo.png",
-      "sizes": "200x200",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
-}
+{"name":"Goalie Tracker","short_name":"GoalieTracker","start_url":"./index.html","display":"standalone","background_color":"#f3edda","theme_color":"#211f1b"}

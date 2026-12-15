@@ -19,13 +19,6 @@ function createApp() {
   const context = {
     document: {
       getElementById: id => elements.get(id),
-      querySelectorAll: () => [],
-      body: {
-        classList: {
-          contains: () => false,
-          toggle: () => {},
-        },
-      },
     },
     localStorage: {
       getItem: key => storage.get(key) ?? null,
